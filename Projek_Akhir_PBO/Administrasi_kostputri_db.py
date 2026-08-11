@@ -1,7 +1,3 @@
-# ==============================================================
-# SISTEM ADMINISTRASI KOST-AN PUTRI
-# Tugas PBO - Dengan 4 Pilar OOP
-# ==============================================================
 from abc import ABC, abstractmethod
 import mysql.connector
 from mysql.connector import Error
@@ -307,10 +303,6 @@ def menu():
         else:
             print("Pilihan tidak valid!")
 
-
-# ==============================================================
-# TITIK MASUK PROGRAM
-# ==============================================================
 if __name__ == "__main__":
     try:
         menu()
