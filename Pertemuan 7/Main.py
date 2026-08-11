@@ -23,5 +23,5 @@ guru_bhs = Guru_Bahasa("Pak Budi")
 print("--- Simulasi Mengajar (Dengan Polymorphism) ---")
 simulasikan_mengajar(guru_umum)  
 simulasikan_mengajar(guru_mtk)    
-simulasikan_mengajar(guru_bhs)   
+simulasikan_mengajar(guru_bhs)
                     
